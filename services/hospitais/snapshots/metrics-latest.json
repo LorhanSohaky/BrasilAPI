@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T14:00:27.658Z",
-  "run_id": "2026-12-17T13-52-54-803Z",
+  "generated_at": "2026-12-18T13:36:52.353Z",
+  "run_id": "2026-12-18T13-29-05-224Z",
   "totals": {
     "hospitais": 2342,
     "ciatox": 32,
@@ -22,163 +22,163 @@
     {
       "state_code": "AC",
       "status": "ok",
-      "synced_at": "2026-12-17T09:15:02.580554+00:00",
+      "synced_at": "2026-12-18T09:08:16.42643+00:00",
       "updated_at": null
     },
     {
       "state_code": "AL",
       "status": "ok",
-      "synced_at": "2026-12-17T09:12:42.415672+00:00",
+      "synced_at": "2026-12-18T09:04:58.553732+00:00",
       "updated_at": null
     },
     {
       "state_code": "AM",
       "status": "ok",
-      "synced_at": "2026-12-17T09:13:13.510173+00:00",
+      "synced_at": "2026-12-18T09:05:22.689908+00:00",
       "updated_at": null
     },
     {
       "state_code": "AP",
       "status": "ok",
-      "synced_at": "2026-12-17T09:18:36.899341+00:00",
+      "synced_at": "2026-12-18T09:08:02.151676+00:00",
       "updated_at": null
     },
     {
       "state_code": "BA",
       "status": "ok",
-      "synced_at": "2026-12-17T09:20:22.983424+00:00",
+      "synced_at": "2026-12-18T09:10:18.219715+00:00",
       "updated_at": null
     },
     {
       "state_code": "CE",
       "status": "ok",
-      "synced_at": "2026-12-17T09:19:16.551327+00:00",
+      "synced_at": "2026-12-18T09:09:35.531052+00:00",
       "updated_at": null
     },
     {
       "state_code": "DF",
       "status": "ok",
-      "synced_at": "2026-12-17T09:12:35.526203+00:00",
+      "synced_at": "2026-12-18T09:06:53.541955+00:00",
       "updated_at": null
     },
     {
       "state_code": "ES",
       "status": "ok",
-      "synced_at": "2026-12-17T09:15:21.927365+00:00",
+      "synced_at": "2026-12-18T09:08:27.891587+00:00",
       "updated_at": null
     },
     {
       "state_code": "GO",
       "status": "ok",
-      "synced_at": "2026-12-17T09:14:52.974755+00:00",
+      "synced_at": "2026-12-18T09:06:27.782628+00:00",
       "updated_at": null
     },
     {
       "state_code": "MA",
       "status": "ok",
-      "synced_at": "2026-12-17T09:16:34.027155+00:00",
+      "synced_at": "2026-12-18T09:09:14.519095+00:00",
       "updated_at": null
     },
     {
       "state_code": "MG",
       "status": "ok",
-      "synced_at": "2026-12-17T09:22:00.03127+00:00",
+      "synced_at": "2026-12-18T09:11:34.351406+00:00",
       "updated_at": null
     },
     {
       "state_code": "MS",
       "status": "ok",
-      "synced_at": "2026-12-17T09:16:59.678293+00:00",
+      "synced_at": "2026-12-18T09:07:05.122573+00:00",
       "updated_at": null
     },
     {
       "state_code": "MT",
       "status": "ok",
-      "synced_at": "2026-12-17T09:20:50.059813+00:00",
+      "synced_at": "2026-12-18T09:10:34.323653+00:00",
       "updated_at": null
     },
     {
       "state_code": "PA",
       "status": "ok",
-      "synced_at": "2026-12-17T09:15:58.952219+00:00",
+      "synced_at": "2026-12-18T09:08:52.138282+00:00",
       "updated_at": null
     },
     {
       "state_code": "PB",
       "status": "ok",
-      "synced_at": "2026-12-17T09:18:43.349778+00:00",
+      "synced_at": "2026-12-18T09:08:08.585769+00:00",
       "updated_at": null
     },
     {
       "state_code": "PE",
       "status": "ok",
-      "synced_at": "2026-12-17T09:18:55.854188+00:00",
+      "synced_at": "2026-12-18T09:09:22.574312+00:00",
       "updated_at": null
     },
     {
       "state_code": "PI",
       "status": "ok",
-      "synced_at": "2026-12-17T09:12:30.083341+00:00",
+      "synced_at": "2026-12-18T09:06:49.981496+00:00",
       "updated_at": null
     },
     {
       "state_code": "PR",
       "status": "ok",
-      "synced_at": "2026-12-17T09:13:51.716672+00:00",
+      "synced_at": "2026-12-18T09:05:48.127852+00:00",
       "updated_at": null
     },
     {
       "state_code": "RJ",
       "status": "ok",
-      "synced_at": "2026-12-17T09:12:53.085289+00:00",
+      "synced_at": "2026-12-18T09:05:06.378015+00:00",
       "updated_at": null
     },
     {
       "state_code": "RN",
       "status": "ok",
-      "synced_at": "2026-12-17T09:14:55.684922+00:00",
+      "synced_at": "2026-12-18T09:08:11.485029+00:00",
       "updated_at": null
     },
     {
       "state_code": "RO",
       "status": "ok",
-      "synced_at": "2026-12-17T09:18:27.813482+00:00",
+      "synced_at": "2026-12-18T09:07:53.112973+00:00",
       "updated_at": null
     },
     {
       "state_code": "RR",
       "status": "ok",
-      "synced_at": "2026-12-17T09:19:02.595697+00:00",
+      "synced_at": "2026-12-18T09:09:27.100656+00:00",
       "updated_at": null
     },
     {
       "state_code": "RS",
       "status": "ok",
-      "synced_at": "2026-12-17T09:12:20.892293+00:00",
+      "synced_at": "2026-12-18T09:06:45.403193+00:00",
       "updated_at": null
     },
     {
       "state_code": "SC",
       "status": "ok",
-      "synced_at": "2026-12-17T09:14:31.13846+00:00",
+      "synced_at": "2026-12-18T09:06:12.965782+00:00",
       "updated_at": null
     },
     {
       "state_code": "SE",
       "status": "ok",
-      "synced_at": "2026-12-17T09:18:49.468487+00:00",
+      "synced_at": "2026-12-18T09:09:18.530134+00:00",
       "updated_at": null
     },
     {
       "state_code": "SP",
       "status": "ok",
-      "synced_at": "2026-12-17T09:18:15.066955+00:00",
+      "synced_at": "2026-12-18T09:07:45.951445+00:00",
       "updated_at": null
     },
     {
       "state_code": "TO",
       "status": "ok",
-      "synced_at": "2026-12-17T09:11:53.793135+00:00",
+      "synced_at": "2026-12-18T09:06:34.310255+00:00",
       "updated_at": null
     }
   ],
